@@ -3,7 +3,7 @@
 Welcome to the westga-emr wiki! WestGA-EMR is an electronic medical record system used by an hospital to schedule patients appointments, appointments visit and manage patients' medical records. It is also used to manage hospital staffs and assists them in performing their daily tasks.
 
 #Development Team
- ##WestGA-CS6232-G4
+##WestGA-CS6232-G4
  Name                   | Email
  ---------------------- | --------------------
   **Vincent Adeyemi** | _vadeyem1@my.westga.edu_
