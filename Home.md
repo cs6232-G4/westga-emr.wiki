@@ -12,6 +12,4 @@ Welcome to the westga-emr wiki! WestGA-EMR is an electronic medical record syste
 
 [WestGA EMR EERD](gs4-emr-eerd.pdf "EERD PDF")
 
-### Mockup file: [link to mockup](https://github.com/cs6232-G4/westga-emr/blob/main/WestGA-EMR-Mockup.pdf)
-
 
