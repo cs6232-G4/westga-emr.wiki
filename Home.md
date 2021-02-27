@@ -10,6 +10,6 @@ Welcome to the westga-emr wiki! WestGA-EMR is an electronic medical record syste
   **Santosh Kumar Jha** | _sjha1@my.westga.edu_
   **Jonathan Gregory Murrell** | _jmurrel1@my.westga.edu_
 
-[WestGA EMR EERD](gs4-emr-eerd.pdf "EERD PDF")
-[WestGA EMR Mockup](WestGA-EMR-Mockup.pdf "Mockup PDF")
+#### [WestGA EMR EERD](gs4-emr-eerd.pdf "EERD PDF")
+#### [WestGA EMR Mockup](WestGA-EMR-Mockup.pdf "Mockup PDF")
 
